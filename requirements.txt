@@ -1,0 +1,8 @@
+pyspark
+streamlit
+pandas
+numpy
+scikit-learn
+rank-bm25
+pypdf
+python-docx
